@@ -1,0 +1,29 @@
+{
+   "name": "dd-form-files",
+   "description": "Plugin for creating a custom field files",
+   "version": "1.0.0",
+   "homepage": "https://github.com/GreyAdmiral",
+   "repository": "git://github.com/GreyAdmiral/dd-form-files.git",
+   "author": "Binarion (https://greyadmiral.github.io/)",
+   "main": "dist/index.js",
+   "files": [
+      "dist"
+   ],
+   "keywords": [
+      "plugin",
+      "form",
+      "files",
+      "dd-form-files"
+   ],
+   "license": "MIT",
+   "scripts": {
+      "build": "rm -rf dist && rollup -c"
+   },
+   "devDependencies": {
+      "@babel/preset-env": "^7.29.5",
+      "@rollup/plugin-babel": "^7.0.0",
+      "@rollup/plugin-commonjs": "^29.0.2",
+      "@rollup/plugin-terser": "^1.0.0",
+      "rollup": "^4.60.4"
+   }
+}
