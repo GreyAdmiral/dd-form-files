@@ -2,7 +2,7 @@
    "name": "dd-form-files",
    "description": "Plugin for creating a custom field files",
    "version": "1.0.0",
-   "homepage": "https://github.com/GreyAdmiral",
+   "homepage": "https://github.com/GreyAdmiral/dd-form-files",
    "repository": "git://github.com/GreyAdmiral/dd-form-files.git",
    "author": "Binarion (https://greyadmiral.github.io/)",
    "main": "dist/index.js",
